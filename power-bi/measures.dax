@@ -1,0 +1,60 @@
+// =====================================================================
+// DAX measures - create in a dedicated "_Measures" table
+// Model: fact_interval, fact_agent_daily -> dim_date[date]; fact_interval -> dim_queue[queue];
+//        fact_agent_daily -> dim_agent[agent_id]   (all single-direction, many-to-one)
+// =====================================================================
+
+// ---------- Volume & service ----------
+Calls Offered     = SUM ( fact_interval[offered] )
+Calls Handled     = SUM ( fact_interval[handled] )
+Calls Abandoned   = SUM ( fact_interval[abandoned] )
+
+Service Level %   = DIVIDE ( SUM ( fact_interval[answered_in_sla] ), [Calls Handled] )
+Abandon Rate %    = DIVIDE ( [Calls Abandoned], [Calls Offered] )
+
+// Weighted AHT: total handle time / calls handled (avoids averaging interval averages)
+AHT (sec)         = DIVIDE ( SUM ( fact_interval[handle_sec] ), [Calls Handled] )
+AHT (mm:ss)       =
+    VAR s = ROUND ( [AHT (sec)], 0 )
+    RETURN FORMAT ( INT ( s / 60 ), "0" ) & ":" & FORMAT ( MOD ( s, 60 ), "00" )
+
+// Target comes from dim_queue; weighted by volume when several queues are in context
+SL Target         =
+    DIVIDE (
+        SUMX ( VALUES ( dim_queue[queue] ), CALCULATE ( [Calls Handled] ) * CALCULATE ( MAX ( dim_queue[sl_target] ) ) ),
+        [Calls Handled]
+    )
+SL vs Target      = [Service Level %] - [SL Target]
+SL Status Color   = IF ( [SL vs Target] >= 0, "#2E7D32", "#C62828" )   // use in conditional formatting (field value)
+
+// ---------- Workload ----------
+Workload Hours    = DIVIDE ( SUM ( fact_interval[handle_sec] ), 3600 )
+Staffed Hours     = SUM ( fact_interval[staffed_agents] ) * 0.5        // 30-minute intervals
+Occupancy %       = DIVIDE ( [Workload Hours], [Staffed Hours] )
+
+// ---------- Time intelligence (dim_date marked as date table) ----------
+Calls Offered PM  = CALCULATE ( [Calls Offered], DATEADD ( dim_date[date], -1, MONTH ) )
+Calls MoM %       = DIVIDE ( [Calls Offered] - [Calls Offered PM], [Calls Offered PM] )
+Calls Offered PY  = CALCULATE ( [Calls Offered], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+Calls YoY %       = DIVIDE ( [Calls Offered] - [Calls Offered PY], [Calls Offered PY] )
+Calls Offered 4wk Avg =
+    AVERAGEX ( DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -28, DAY ), CALCULATE ( [Calls Offered] ) )
+
+// ---------- Agent performance ----------
+Agent Calls       = SUM ( fact_agent_daily[calls_handled] )
+Agent AHT (sec)   = DIVIDE ( SUM ( fact_agent_daily[handle_sec] ), [Agent Calls] )
+Adherence %       = AVERAGE ( fact_agent_daily[adherence_pct] )
+CSAT              = AVERAGE ( fact_agent_daily[csat_avg] )
+QA Score          = AVERAGE ( fact_agent_daily[qa_score] )
+
+Agent CSAT Rank   =
+    IF ( HASONEVALUE ( dim_agent[agent_name] ),
+         RANKX ( ALLSELECTED ( dim_agent[agent_name] ), [CSAT], , DESC, DENSE ) )
+
+Agents Below Adherence Target =
+    COUNTROWS ( FILTER ( VALUES ( dim_agent[agent_id] ), [Adherence %] < 0.88 ) )
+
+// ---------- Dynamic title ----------
+Report Title      =
+    "Contact Center Performance - "
+        & IF ( ISFILTERED ( dim_queue[queue] ), CONCATENATEX ( VALUES ( dim_queue[queue] ), dim_queue[queue], ", " ), "All Queues" )

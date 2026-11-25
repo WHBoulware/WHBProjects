@@ -1,0 +1,121 @@
+agent_id,agent_name,team,site,supervisor,hire_date
+1001,Lena Reyes,Billing,Remote,SUP-1,2025-04-21
+1002,Ada Hayes,Billing,Tampa,SUP-4,2023-09-03
+1003,Omar Wells,Billing,Remote,SUP-7,2019-07-04
+1004,Owen Patel,Billing,Tampa,SUP-1,2022-03-02
+1005,Jude Cruz,Billing,Tampa,SUP-8,2025-01-27
+1006,Ivy Chen,Billing,Remote,SUP-3,2022-03-19
+1007,Eli Cruz,Billing,Tampa,SUP-3,2021-11-21
+1008,Ava Grant,Billing,Tampa,SUP-1,2021-11-27
+1009,Mira Grant,Billing,Tampa,SUP-1,2022-02-28
+1010,Maya Shah,Billing,Remote,SUP-4,2021-07-04
+1011,Nina Rivera,Billing,Remote,SUP-4,2023-01-08
+1012,Ivy Price,Billing,Tampa,SUP-6,2023-12-24
+1013,Rosa Ford,Billing,Remote,SUP-5,2020-12-16
+1014,Zoe Chen,Billing,Remote,SUP-4,2022-11-06
+1015,Maya Diaz,Billing,Tampa,SUP-8,2024-03-22
+1016,Ezra Price,Billing,Remote,SUP-3,2023-11-28
+1017,Sage Brooks,Billing,Remote,SUP-4,2019-09-02
+1018,Mira Shah,Billing,Remote,SUP-5,2024-07-29
+1019,Noah Price,Billing,Tampa,SUP-3,2023-10-15
+1020,Jude Ford,Billing,Tampa,SUP-6,2019-07-30
+1021,Ada Cruz,Billing,Remote,SUP-6,2022-08-28
+1022,Finn Diaz,Billing,Tampa,SUP-6,2019-04-03
+1023,Sage Moore,Billing,Remote,SUP-7,2023-09-04
+1024,Dev Moore,Billing,Remote,SUP-2,2020-11-29
+1025,Maya Hart,Billing,Remote,SUP-2,2019-05-29
+1026,Ava Chen,Billing,Tampa,SUP-7,2022-06-13
+1027,Leah Wells,Billing,Tampa,SUP-6,2023-07-03
+1028,Finn Grant,Billing,Remote,SUP-6,2025-03-02
+1029,Ivy Reyes,Billing,Tampa,SUP-1,2021-11-04
+1030,Rosa Ortiz,Billing,Remote,SUP-1,2020-03-03
+1031,Owen Brooks,Billing,Remote,SUP-5,2019-08-23
+1032,Ivy Ford,Billing,Tampa,SUP-6,2020-10-23
+1033,Owen Rivera,Billing,Tampa,SUP-6,2021-04-26
+1034,Omar Reyes,Billing,Tampa,SUP-4,2025-09-23
+1035,Sage Brooks,Billing,Remote,SUP-7,2022-10-12
+1036,Noah Bell,Billing,Tampa,SUP-5,2021-08-07
+1037,Omar Diaz,Billing,Remote,SUP-6,2019-09-24
+1038,Nina Hayes,Billing,Remote,SUP-1,2022-10-25
+1039,Theo Ortiz,Billing,Remote,SUP-6,2021-11-18
+1040,Maya Cruz,Billing,Remote,SUP-5,2023-07-25
+1041,Nico Bell,Billing,Remote,SUP-2,2020-09-15
+1042,Lucy Rivera,Billing,Tampa,SUP-2,2022-06-28
+1043,Raj Price,Billing,Tampa,SUP-5,2021-01-14
+1044,Ada Ford,Billing,Tampa,SUP-4,2020-10-29
+1045,Ivy Moore,Billing,Tampa,SUP-1,2025-01-01
+1046,Liam Chen,Billing,Tampa,SUP-2,2019-07-22
+1047,Lucy Moore,Billing,Remote,SUP-6,2019-09-05
+1048,Omar Hart,Billing,Tampa,SUP-5,2021-12-05
+1049,Leah Grant,Billing,Tampa,SUP-2,2019-05-25
+1050,Raj Ortiz,Billing,Tampa,SUP-5,2025-03-08
+1051,Liam Reyes,Tech Support,Tampa,SUP-8,2023-01-17
+1052,Kai Cruz,Tech Support,Tampa,SUP-5,2025-01-14
+1053,Sage Price,Tech Support,Remote,SUP-7,2020-10-25
+1054,Mira Ortiz,Tech Support,Tampa,SUP-4,2021-05-17
+1055,Tess Diaz,Tech Support,Tampa,SUP-1,2021-07-17
+1056,Ezra Wells,Tech Support,Remote,SUP-5,2024-07-08
+1057,Liam Ford,Tech Support,Remote,SUP-1,2025-04-13
+1058,Ada Reyes,Tech Support,Remote,SUP-7,2020-04-09
+1059,Owen Price,Tech Support,Remote,SUP-1,2022-09-20
+1060,Ivy Lopez,Tech Support,Remote,SUP-4,2024-07-17
+1061,Finn Hart,Tech Support,Tampa,SUP-6,2023-12-18
+1062,Lucy Moore,Tech Support,Tampa,SUP-4,2025-11-16
+1063,Zoe Ford,Tech Support,Remote,SUP-7,2021-07-27
+1064,Liam Reyes,Tech Support,Remote,SUP-6,2022-05-10
+1065,Maya Price,Tech Support,Remote,SUP-1,2024-11-26
+1066,June Reyes,Tech Support,Tampa,SUP-3,2023-03-10
+1067,Maya Moore,Tech Support,Remote,SUP-4,2022-02-23
+1068,Dev Wells,Tech Support,Tampa,SUP-8,2020-10-16
+1069,Leah Patel,Tech Support,Remote,SUP-1,2026-02-03
+1070,June Moore,Tech Support,Tampa,SUP-6,2021-04-21
+1071,Raj Grant,Tech Support,Remote,SUP-1,2019-10-29
+1072,Reed Hayes,Tech Support,Remote,SUP-7,2025-03-08
+1073,Cole Shah,Tech Support,Tampa,SUP-6,2020-09-27
+1074,Omar Patel,Tech Support,Tampa,SUP-1,2021-03-26
+1075,Leah Shah,Tech Support,Tampa,SUP-6,2023-01-24
+1076,Nico Bell,Tech Support,Tampa,SUP-1,2023-08-09
+1077,Theo Kim,Tech Support,Remote,SUP-2,2022-06-21
+1078,Eli Reyes,Tech Support,Tampa,SUP-7,2023-04-23
+1079,Zoe Nguyen,Tech Support,Remote,SUP-5,2020-03-20
+1080,Raj Shah,Tech Support,Remote,SUP-8,2023-08-19
+1081,Owen Reyes,Tech Support,Tampa,SUP-4,2024-09-18
+1082,Zoe Nguyen,Tech Support,Remote,SUP-3,2022-12-26
+1083,Zoe Chen,Tech Support,Tampa,SUP-2,2021-04-02
+1084,Reed Shah,Tech Support,Remote,SUP-6,2020-05-15
+1085,June Bell,Tech Support,Remote,SUP-2,2022-03-13
+1086,Ivy Grant,Tech Support,Tampa,SUP-5,2024-03-25
+1087,Finn Hayes,Tech Support,Tampa,SUP-3,2019-05-20
+1088,Sage Shah,Tech Support,Tampa,SUP-6,2025-06-26
+1089,Ezra Bell,Tech Support,Remote,SUP-1,2021-11-08
+1090,Maya Cruz,Tech Support,Tampa,SUP-3,2021-09-11
+1091,Liam Brooks,Tech Support,Remote,SUP-5,2021-02-11
+1092,Omar Bell,Tech Support,Remote,SUP-3,2025-09-01
+1093,Cole Moore,Tech Support,Remote,SUP-8,2024-06-07
+1094,Jude Ortiz,Tech Support,Tampa,SUP-6,2020-06-11
+1095,Sage Price,Tech Support,Tampa,SUP-5,2022-05-30
+1096,Eli Wells,Sales,Remote,SUP-5,2020-07-10
+1097,Ada Rivera,Sales,Remote,SUP-7,2019-05-29
+1098,Tess Lopez,Sales,Tampa,SUP-2,2022-05-06
+1099,Dev Diaz,Sales,Tampa,SUP-2,2021-04-29
+1100,Theo Hayes,Sales,Remote,SUP-1,2024-04-27
+1101,Eli Cruz,Sales,Tampa,SUP-4,2021-10-03
+1102,Lucy Hayes,Sales,Tampa,SUP-1,2021-08-04
+1103,Ivy Hart,Sales,Tampa,SUP-7,2022-05-10
+1104,Finn Grant,Sales,Tampa,SUP-8,2023-11-30
+1105,Ava Reyes,Sales,Tampa,SUP-3,2025-07-31
+1106,Noah Shah,Sales,Tampa,SUP-2,2024-06-22
+1107,Nico Hayes,Sales,Tampa,SUP-8,2024-12-15
+1108,Eli Ford,Sales,Remote,SUP-7,2019-11-19
+1109,Owen Nguyen,Sales,Remote,SUP-7,2023-08-21
+1110,Raj Ford,Sales,Tampa,SUP-7,2022-06-21
+1111,Eli Hayes,Sales,Tampa,SUP-3,2024-08-07
+1112,Theo Nguyen,Sales,Tampa,SUP-2,2024-10-10
+1113,Kai Diaz,Sales,Remote,SUP-1,2019-11-26
+1114,Kai Reyes,Sales,Tampa,SUP-1,2025-02-22
+1115,Raj Ford,Sales,Remote,SUP-3,2022-08-13
+1116,Zoe Kim,Sales,Tampa,SUP-4,2022-07-10
+1117,Kai Ortiz,Sales,Remote,SUP-5,2025-04-07
+1118,Omar Wells,Sales,Tampa,SUP-7,2020-11-24
+1119,Rosa Hart,Sales,Remote,SUP-6,2019-10-11
+1120,Nina Grant,Sales,Remote,SUP-6,2026-02-12
