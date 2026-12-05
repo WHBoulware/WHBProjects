@@ -1,6 +1,6 @@
 # Data Analyst Portfolio: Contact Center Operations Analytics
 
-One realistic business problem worked end to end in every major data analysis tool: **Python, SQL, R, Excel, Tableau, Power BI, and an interactive Plotly dashboard.**
+One realistic business problem worked end to end in every major data analysis tool (**Python, SQL, R, Excel, Tableau, Power BI, and an interactive Plotly dashboard**), plus the contact center systems behind the data: **Amazon Connect** reporting, **NICE IEX** WFM analysis, and the integration between them.
 
 All projects use the same synthetic dataset from a fictional 120-agent, 3-queue contact center (Jan 2025 – Jun 2026). Because every tool works from the same data, the headline numbers cross-check across tools (see [Validation](#validation)).
 
@@ -21,6 +21,9 @@ All projects use the same synthetic dataset from a fictional 120-agent, 3-queue 
 | 5 | **Tableau** | [Service Level Dashboard spec](tableau/README.md) | When and where do we miss service level? | Calculated fields, FIXED/INCLUDE LODs, table calcs, parameters, dashboard actions |
 | 6 | **Power BI** | [Performance Report model](power-bi/README.md) | Are we hitting target, and is it volume or staffing? | Power Query (M), star schema, 25+ DAX measures, time intelligence |
 | 7 | **Plotly / HTML** | [Interactive Dashboard](dashboard/build_dashboard.py) | One shareable page for leadership | Plotly, range sliders, dropdown filters, GitHub Pages |
+| 8 | **Amazon Connect** | [CTR & API Reporting](amazon-connect/README.md) | Can we report straight from Connect's raw data and APIs? | CTR JSON → DuckDB/Athena, GetMetricDataV2, GetCurrentMetricData, Kinesis Lambda, pytest + botocore Stubber |
+| 9 | **NICE IEX** | [WFM Forecast & Adherence Reports](nice-iex/README.md) | Was an SL miss caused by the forecast, the schedule, or attendance? | Forecast vs. actual, Erlang C on actuals, minute-level adherence & conformance from agent events |
+| 10 | **Integration** | [Connect ↔ IEX Data Flows](integrations/README.md) | Is the data moving between systems complete and correct? | ACD→WFM interval feed with control totals, roster/logon audit, mapping tables, architecture |
 
 ---
 
@@ -52,6 +55,14 @@ A ggplot2 + `lm()` analysis of 120 agents. QA score and schedule adherence are b
 ### 5–6 · Tableau and Power BI
 Full build specs: every calculated field, LOD expression, M query and DAX measure, plus the page layouts and validation checkpoints. The Power BI queries load data straight from this repo's raw GitHub URLs.
 
+### 8–10 · Amazon Connect, NICE IEX & integration
+19,328 synthetic CTRs in Connect's native JSON format reconcile to the interval data with **0 mismatches**. IEX forecast and schedule exports are joined to Connect actuals to find the root cause of every missed service level interval. Adherence is rebuilt minute by minute from the Connect agent event stream. A roster audit catches the logon errors that quietly break WFM reporting: blank, duplicate, case-mismatched and orphaned logons.
+
+![IEX intraday](images/iex_intraday_billing.png)
+![Schedule vs actual](images/iex_schedule_vs_actual.png)
+
+Architecture, data contracts and the integration "gotchas" (UTC vs. local time, enqueue-time attribution, CTR updates, zero-filled intervals) are documented in [`integrations/`](integrations/README.md).
+
 ### Exploratory visuals
 | Arrival pattern | Service level vs. load |
 |---|---|
@@ -81,8 +92,11 @@ The same KPIs computed independently in each tool, H1 2026, all queues:
 ├── tableau/                  # calculated fields + dashboard build spec
 ├── power-bi/                 # Power Query M, DAX measures, model + report spec
 ├── dashboard/ → docs/        # Plotly dashboard source → GitHub Pages site
+├── amazon-connect/           # CTRs, agent events, DuckDB + Athena SQL, boto3 API, Lambda, tests
+├── nice-iex/                 # IEX-style exports, forecast-vs-actual and adherence reports
+├── integrations/             # architecture, ACD→WFM feed, roster audit, mapping config
 ├── images/                   # charts used in this README
-└── .github/workflows/ci.yml  # re-runs Python, SQL, R and the dashboard on every push
+└── .github/workflows/ci.yml  # re-runs every analysis, the Connect/IEX pipelines and tests on every push
 ```
 
 ## Reproduce
@@ -94,6 +108,12 @@ cd python && jupyter nbconvert --to notebook --execute --inplace contact_center_
 python excel/build_workbook.py        # Excel workbook
 python dashboard/build_dashboard.py   # docs/index.html
 Rscript r/agent_performance.R         # needs R with readr, dplyr, tidyr, ggplot2, scales
+
+python amazon-connect/generate_ctr.py && python amazon-connect/ctr_to_intervals.py
+python nice-iex/generate_iex_data.py
+python nice-iex/reports/forecast_vs_actual.py && python nice-iex/reports/adherence_report.py
+python integrations/acd_to_wfm_feed.py && python integrations/roster_audit.py
+python -m pytest amazon-connect/tests
 ```
 
 ---

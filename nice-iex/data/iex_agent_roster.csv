@@ -1,0 +1,121 @@
+iex_agent_id,agent_name,mu,acd_logon,seniority_date,status
+41001,Lena Reyes,MU 10 - Billing,lreyes1001,2025-04-21,Active
+41002,Ada Hayes,MU 10 - Billing,ahayes1002,2023-09-03,Active
+41003,Omar Wells,MU 10 - Billing,owells1003,2019-07-04,Active
+41004,Owen Patel,MU 10 - Billing,OPATEL1004,2022-03-02,Active
+41005,Jude Cruz,MU 10 - Billing,jcruz1005,2025-01-27,Active
+41006,Ivy Chen,MU 10 - Billing,ichen1006,2022-03-19,Active
+41007,Eli Cruz,MU 10 - Billing,ecruz1007,2021-11-21,Active
+41008,Ava Grant,MU 10 - Billing,agrant1008,2021-11-27,Active
+41009,Mira Grant,MU 10 - Billing,mshah1010,2022-02-28,Active
+41010,Maya Shah,MU 10 - Billing,mshah1010,2021-07-04,Active
+41011,Nina Rivera,MU 10 - Billing,nrivera1011,2023-01-08,Active
+41012,Ivy Price,MU 10 - Billing,iprice1012,2023-12-24,Active
+41013,Rosa Ford,MU 10 - Billing,rford1013,2020-12-16,Active
+41014,Zoe Chen,MU 10 - Billing,zchen1014,2022-11-06,Active
+41015,Maya Diaz,MU 10 - Billing,mdiaz1015,2024-03-22,Active
+41016,Ezra Price,MU 10 - Billing,eprice1016,2023-11-28,Active
+41017,Sage Brooks,MU 10 - Billing,sbrooks1017,2019-09-02,Active
+41018,Mira Shah,MU 10 - Billing,mshah1018,2024-07-29,Active
+41019,Noah Price,MU 10 - Billing,nprice1019,2023-10-15,Active
+41020,Jude Ford,MU 10 - Billing,jford1020,2019-07-30,Active
+41021,Ada Cruz,MU 10 - Billing,acruz1021,2022-08-28,Active
+41022,Finn Diaz,MU 10 - Billing,fdiaz1022,2019-04-03,Active
+41023,Sage Moore,MU 10 - Billing,smoore1023,2023-09-04,Active
+41024,Dev Moore,MU 10 - Billing,dmoore1024,2020-11-29,Active
+41025,Maya Hart,MU 10 - Billing,mhart1025,2019-05-29,Active
+41026,Ava Chen,MU 10 - Billing,achen1026,2022-06-13,Active
+41027,Leah Wells,MU 10 - Billing,lwells1027,2023-07-03,Active
+41028,Finn Grant,MU 10 - Billing,fgrant1028,2025-03-02,Active
+41029,Ivy Reyes,MU 10 - Billing,ireyes1029,2021-11-04,Active
+41030,Rosa Ortiz,MU 10 - Billing,rortiz1030,2020-03-03,Active
+41031,Owen Brooks,MU 10 - Billing,obrooks1031,2019-08-23,Active
+41032,Ivy Ford,MU 10 - Billing,iford1032,2020-10-23,Active
+41033,Owen Rivera,MU 10 - Billing,orivera1033,2021-04-26,Active
+41034,Omar Reyes,MU 10 - Billing,oreyes1034,2025-09-23,Active
+41035,Sage Brooks,MU 10 - Billing,sbrooks1035,2022-10-12,Active
+41036,Noah Bell,MU 10 - Billing,nbell1036,2021-08-07,Active
+41037,Omar Diaz,MU 10 - Billing,odiaz1037,2019-09-24,Active
+41038,Nina Hayes,MU 10 - Billing,nhayes1038,2022-10-25,Active
+41039,Theo Ortiz,MU 10 - Billing,tortiz1039,2021-11-18,Active
+41040,Maya Cruz,MU 10 - Billing,mcruz1040,2023-07-25,Active
+41041,Nico Bell,MU 10 - Billing,nbell1041,2020-09-15,Active
+41042,Lucy Rivera,MU 10 - Billing,lrivera1042,2022-06-28,Active
+41043,Raj Price,MU 10 - Billing,rprice1043,2021-01-14,Active
+41044,Ada Ford,MU 10 - Billing,aford1044,2020-10-29,Active
+41045,Ivy Moore,MU 10 - Billing,imoore1045,2025-01-01,Active
+41046,Liam Chen,MU 10 - Billing,lchen1046,2019-07-22,Active
+41047,Lucy Moore,MU 10 - Billing,lmoore1047,2019-09-05,Active
+41048,Omar Hart,MU 10 - Billing,ohart1048,2021-12-05,Active
+41049,Leah Grant,MU 10 - Billing,lgrant1049,2019-05-25,Active
+41050,Raj Ortiz,MU 10 - Billing,rortiz1050,2025-03-08,Active
+41051,Liam Reyes,MU 20 - Tech Support,lreyes1051,2023-01-17,Active
+41052,Kai Cruz,MU 20 - Tech Support,kcruz1052,2025-01-14,Active
+41053,Sage Price,MU 20 - Tech Support,sprice1053,2020-10-25,Active
+41054,Mira Ortiz,MU 20 - Tech Support,mortiz1054,2021-05-17,Active
+41055,Tess Diaz,MU 20 - Tech Support,tdiaz1055,2021-07-17,Active
+41056,Ezra Wells,MU 20 - Tech Support,ewells1056,2024-07-08,Active
+41057,Liam Ford,MU 20 - Tech Support,lford1057,2025-04-13,Active
+41058,Ada Reyes,MU 20 - Tech Support,areyes1058,2020-04-09,Active
+41059,Owen Price,MU 20 - Tech Support,oprice1059,2022-09-20,Active
+41060,Ivy Lopez,MU 20 - Tech Support,ilopez1060,2024-07-17,Active
+41061,Finn Hart,MU 20 - Tech Support,,2023-12-18,Active
+41062,Lucy Moore,MU 20 - Tech Support,lmoore1062,2025-11-16,Active
+41063,Zoe Ford,MU 20 - Tech Support,zford1063,2021-07-27,Active
+41064,Liam Reyes,MU 20 - Tech Support,lreyes1064,2022-05-10,Active
+41065,Maya Price,MU 20 - Tech Support,mprice1065,2024-11-26,Active
+41066,June Reyes,MU 20 - Tech Support,jreyes1066,2023-03-10,Active
+41067,Maya Moore,MU 20 - Tech Support,mmoore1067,2022-02-23,Active
+41068,Dev Wells,MU 20 - Tech Support,dwells1068,2020-10-16,Active
+41069,Leah Patel,MU 20 - Tech Support,lpatel1069,2026-02-03,Active
+41070,June Moore,MU 20 - Tech Support,jmoore1070,2021-04-21,Active
+41071,Raj Grant,MU 20 - Tech Support,rgrant1071,2019-10-29,Active
+41072,Reed Hayes,MU 20 - Tech Support,rhayes1072,2025-03-08,Active
+41073,Cole Shah,MU 20 - Tech Support,cshah1073,2020-09-27,Active
+41074,Omar Patel,MU 20 - Tech Support,opatel1074,2021-03-26,Active
+41075,Leah Shah,MU 20 - Tech Support,lshah1075,2023-01-24,Active
+41076,Nico Bell,MU 10 - Billing,nbell1076,2023-08-09,Active
+41077,Theo Kim,MU 20 - Tech Support,tkim1077,2022-06-21,Active
+41078,Eli Reyes,MU 20 - Tech Support,ereyes1078,2023-04-23,Active
+41079,Zoe Nguyen,MU 20 - Tech Support,znguyen1079,2020-03-20,Active
+41080,Raj Shah,MU 20 - Tech Support,rshah1080,2023-08-19,Active
+41081,Owen Reyes,MU 20 - Tech Support,oreyes1081,2024-09-18,Active
+41082,Zoe Nguyen,MU 20 - Tech Support,znguyen1082,2022-12-26,Active
+41083,Zoe Chen,MU 20 - Tech Support,zchen1083,2021-04-02,Active
+41084,Reed Shah,MU 20 - Tech Support,rshah1084,2020-05-15,Active
+41085,June Bell,MU 20 - Tech Support,jbell1085,2022-03-13,Active
+41086,Ivy Grant,MU 20 - Tech Support,igrant1086,2024-03-25,Active
+41087,Finn Hayes,MU 20 - Tech Support,fhayes1087,2019-05-20,Active
+41088,Sage Shah,MU 20 - Tech Support,sshah1088,2025-06-26,Active
+41089,Ezra Bell,MU 20 - Tech Support,ebell1089,2021-11-08,Active
+41090,Maya Cruz,MU 20 - Tech Support,mcruz1090,2021-09-11,Active
+41091,Liam Brooks,MU 20 - Tech Support,lbrooks1091,2021-02-11,Active
+41092,Omar Bell,MU 20 - Tech Support,obell1092,2025-09-01,Active
+41093,Cole Moore,MU 20 - Tech Support,cmoore1093,2024-06-07,Active
+41094,Jude Ortiz,MU 20 - Tech Support,jortiz1094,2020-06-11,Active
+41095,Sage Price,MU 20 - Tech Support,sprice1095,2022-05-30,Active
+41096,Eli Wells,MU 30 - Sales,ewells1096,2020-07-10,Active
+41097,Ada Rivera,MU 30 - Sales,arivera1097,2019-05-29,Active
+41098,Tess Lopez,MU 30 - Sales,tlopez1098,2022-05-06,Active
+41099,Dev Diaz,MU 30 - Sales,ddiaz1099,2021-04-29,Active
+41100,Theo Hayes,MU 30 - Sales,thayes1100,2024-04-27,Active
+41101,Eli Cruz,MU 30 - Sales,ecruz1101,2021-10-03,Active
+41102,Lucy Hayes,MU 30 - Sales,lhayes1102,2021-08-04,Active
+41103,Ivy Hart,MU 30 - Sales,ihart1103,2022-05-10,Active
+41104,Finn Grant,MU 30 - Sales,fgrant1104,2023-11-30,Active
+41105,Ava Reyes,MU 30 - Sales,areyes1105,2025-07-31,Active
+41106,Noah Shah,MU 30 - Sales,nshah1106,2024-06-22,Active
+41107,Nico Hayes,MU 30 - Sales,nhayes1107,2024-12-15,Active
+41108,Eli Ford,MU 30 - Sales,eford1108,2019-11-19,Active
+41109,Owen Nguyen,MU 30 - Sales,onguyen1109,2023-08-21,Active
+41110,Raj Ford,MU 30 - Sales,rford1110,2022-06-21,Active
+41112,Theo Nguyen,MU 30 - Sales,tnguyen1112,2024-10-10,Active
+41113,Kai Diaz,MU 30 - Sales,kdiaz1113,2019-11-26,Active
+41114,Kai Reyes,MU 30 - Sales,kreyes1114,2025-02-22,Active
+41115,Raj Ford,MU 30 - Sales,rford1115,2022-08-13,Active
+41116,Zoe Kim,MU 30 - Sales,zkim1116,2022-07-10,Active
+41117,Kai Ortiz,MU 30 - Sales,kortiz1117,2025-04-07,Active
+41118,Omar Wells,MU 30 - Sales,owells1118,2020-11-24,Active
+41119,Rosa Hart,MU 30 - Sales,rhart1119,2019-10-11,Active
+41120,Nina Grant,MU 30 - Sales,ngrant1120,2026-02-12,Active
+49999,Former Agent,MU 30 - Sales,fagent0999,2020-03-02,Active

@@ -23,6 +23,22 @@ jobs:
         run: jupyter nbconvert --to notebook --execute contact_center_forecasting.ipynb --output /tmp/executed.ipynb
       - name: Build dashboard
         run: python dashboard/build_dashboard.py
+      - name: Amazon Connect pipeline + reconciliation
+        run: |
+          python amazon-connect/generate_ctr.py
+          python amazon-connect/ctr_to_intervals.py
+          grep -q "❌" amazon-connect/output/reconciliation.md && exit 1 || true
+      - name: NICE IEX reports
+        run: |
+          python nice-iex/generate_iex_data.py
+          python nice-iex/reports/forecast_vs_actual.py
+          python nice-iex/reports/adherence_report.py
+      - name: Integration jobs
+        run: |
+          python integrations/acd_to_wfm_feed.py
+          python integrations/roster_audit.py
+      - name: Tests
+        run: python -m pytest -q amazon-connect/tests
 
   r-analysis:
     runs-on: ubuntu-latest

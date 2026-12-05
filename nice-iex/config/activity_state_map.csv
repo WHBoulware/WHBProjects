@@ -1,0 +1,6 @@
+iex_activity,connect_agent_status,counts_as_worked,notes
+Open,Available,true,Phone time; Connect status stays Available while the agent is on or wrapping a contact
+Break,Break,false,
+Lunch,Lunch,false,
+Meeting,Meeting,true,Off-phone but paid/worked
+Training,Training,true,Off-phone but paid/worked

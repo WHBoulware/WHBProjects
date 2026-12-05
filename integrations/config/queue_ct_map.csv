@@ -1,0 +1,4 @@
+connect_queue_name,connect_queue_id,wfm_ct_id,wfm_ct_name,wfm_mu
+Billing,q-billing-0001,101,Billing,MU 10 - Billing
+Tech Support,q-techsupport-0002,102,Tech Support,MU 20 - Tech Support
+Sales,q-sales-0003,103,Sales,MU 30 - Sales
